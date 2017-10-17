@@ -37,3 +37,48 @@ We have a `master` branch that contains production code and `develop` that is us
 
 ### communication:
 We use a Telegram group to quickly interact with each other and Asana for tasks organization and schedule.
+
+### user stories:
+
+<div class="tg-wrap"><table>
+  <tr>
+    <th>Id<br></th>
+    <th>Name</th>
+    <th>User Story</th>
+    <th>How-To-Demo</th>
+    <th>Importance</th>
+    <th>Estimate</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Chiedere aiuto per ricordare</td>
+    <td>Come utente del sistema, voglio poter chiedere<br>di essere aiutato a ricodare un particolare evento</td>
+    <td>Essendo nella home della web application, devo poter scrivere un<br>messaggio con la mia richiesta e inviarlo al bot. </td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Ricevere risposta</td>
+    <td>Come utente del sistema, voglio poter ricevere<br>una risposta coerente alla mia richiesta</td>
+    <td>Avendo già scritto un messaggio di senso compiuto al bot, il bot<br>deve rispondermi in Italiano conversazionale</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Ottenere feedback su di una<br>richiesta non soddisfacibile</td>
+    <td>Come utente del sistema, voglio poter ricevere<br>un feedback se la richiesta che ho fatto al bot è<br>scritta in maniera incomprensibile o non è <br>soddisfacibile</td>
+    <td>Avendo già iniziato una discussione con il bot e avendo inviato <br>una richiesta scorretta, il bot deve rispondermi con un messaggio<br>di errore chiedendo di riformulare la richiesta.</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Chiedere info</td>
+    <td>Come utente del sistema, voglio poter chiedere<br>al bot di ricordarmi le sue funzionalità</td>
+    <td>Avendo già iniziato una conversazione con il bot, se scrivo un<br>messaggio contente la parola chiave /help voglio poter ricevere<br>informazioni sulle funzionalità dell'applicazione.</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table></div>
