@@ -1,4 +1,4 @@
-# Welcome to remind-o-matic!
+![](http://www.notizie.it/wp-content/uploads/2017/01/Come-salvare-foto-scaricate-da-Google-Immagini.jpg)# Welcome to remind-o-matic!
 
 Remind-o-matic is an application that helps people to remind forgotten memories like events or places where they went.
 It starts asking you some informations about what's in your mind; starting from these points, it will propose you some possibile alternatives.
