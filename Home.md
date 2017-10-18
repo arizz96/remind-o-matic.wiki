@@ -54,7 +54,7 @@ We use a Telegram group to quickly interact with each other and Asana for tasks 
     <td>Chiedere aiuto per ricordare</td>
     <td>Come utente del sistema, voglio poter chiedere<br>di essere aiutato a ricodare un particolare evento</td>
     <td>Essendo nella home della web application, devo poter scrivere un<br>messaggio con la mia richiesta e inviarlo al bot. </td>
-    <td>1</td>
+    <td>2</td>
     <td>3</td>
   </tr>
   <tr>
@@ -63,7 +63,7 @@ We use a Telegram group to quickly interact with each other and Asana for tasks 
     <td>Come utente del sistema, voglio poter ricevere<br>una risposta coerente alla mia richiesta</td>
     <td>Avendo già scritto un messaggio di senso compiuto al bot, il bot<br>deve rispondermi in Italiano conversazionale</td>
     <td>1</td>
-    <td>6</td>
+    <td>5</td>
   </tr>
   <tr>
     <td>3</td>
