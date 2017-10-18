@@ -28,6 +28,8 @@ When the application can't go further on the memory recognition, it will ask the
 Our application can be used by everyone wants to remember a certain event about his past.
 
 ## Organization
+https://waffle.io/arizz96/remind-o-matic
+
 ### components:
 * Alessandro Rizzo   (178182)
 * Leonardo Dal Ronco (177928)
