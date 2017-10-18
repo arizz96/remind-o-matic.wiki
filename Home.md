@@ -6,7 +6,7 @@ It starts asking you some informations about what's in your mind; starting from 
 During our lifetime, we live a lot of beautiful experiences that, GODDAMIT, will be lost. For example, we surely remember a very nice day at the park, when we were young, but we obviously forgot where that park is and with which friends we shared that moment.
 
 Remind-o-matic will help you to find out these information, asking you few questions about places, music, time and anything else that you can remember about the fact.
-
+![](https://drive.google.com/file/d/0Bxh_LF9Dsi1KcXB6Qk5UOVJjWW8/view?usp=sharing)
 ## Main features
 ### First release
 * recognize what users say
