@@ -19,7 +19,7 @@ Remind-o-matic will help you to find out these information, asking you few quest
 * share memories on socials
 
 ## Mockup
-https://youtu.be/jcT9Mt9wPYU
+https://youtu.be/1hR63cO8XLQ
 
 ## Acceptance strategy
 When the application can't go further on the memory recognition, it will ask the user to validate the results given. The user can edit the result and give a feedback about his experience with our application.
