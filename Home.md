@@ -24,11 +24,12 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 
 https://youtu.be/1hR63cO8XLQ
 
-<!--
+
 ## Validation strategy
 We have gathered informations with personal interviews and a public questionnaire.
-The results are shown in the following chart:
--->
+We ask to the 34 people if they will use a service like remind-o-matic; the results are shown in the following chart:
+
+<img src="https://github.com/arizz96/remind-o-matic/blob/master/chart.png" align="center" />
 
 ## Acceptance strategy
 When the application can't go further on the memory recognition, it will ask the user to validate the results given. The user can edit the result and give a feedback about his experience with our application.
