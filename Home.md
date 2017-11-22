@@ -24,6 +24,10 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 
 https://youtu.be/1hR63cO8XLQ
 
+## Demo
+
+https://remind-o-matic.herokuapp.com
+
 
 ## Validation strategy
 We have gathered informations with personal interviews and a public questionnaire.
