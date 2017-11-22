@@ -42,11 +42,11 @@ Our application can be used by everyone wants to remember a certain event about 
 https://waffle.io/arizz96/remind-o-matic
 
 ### Components:
-* Alessandro Rizzo   (178182)
-* Leonardo Dal Ronco (177928)
-* Giulio Pellizzari  (178052)
-* Domenico Stefani   (178495)
-* Matteo Tadiello    (180008)
+* Alessandro Rizzo   (178182) Backend Developer
+* Leonardo Dal Ronco (177928) DialogFlow & DB master
+* Giulio Pellizzari  (178052) Backend Developer
+* Domenico Stefani   (178495) Frontend Developer
+* Matteo Tadiello    (180008) Frontend Developer
 
 ### Branching strategy:
 We have a `master` branch that contains production code and `develop` that is used for testing purposes. We will create a new branch for every feature or fix, named respectively `feature/<name>` and `fix/<name>`.
