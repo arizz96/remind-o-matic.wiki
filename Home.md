@@ -38,7 +38,7 @@ In addition, to give an idea of the final objective we want to achieve, if the u
 We have gathered informations with personal interviews and a public questionnaire.
 We ask to the 34 people if they will use a service like remind-o-matic; the results are shown in the following chart:
 
-<img src="https://github.com/arizz96/remind-o-matic/blob/master/chart.png" align="center" />
+<img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/chart.png" align="center" />
 
 ## Acceptance strategy
 When the application can't go further on the memory recognition, it will ask the user to validate the results given. The user can edit the result and give a feedback about his experience with our application.
@@ -66,4 +66,6 @@ We use a Telegram group to quickly interact with each other and waffle.io for ta
 ## How remind-o-matic works
 
 ### Conversational flow
+
+
 
