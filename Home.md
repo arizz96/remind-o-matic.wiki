@@ -67,4 +67,8 @@ We use a Telegram group to quickly interact with each other and waffle.io for ta
 
 ### Conversational flow
 
+To keep the flow of the conversation, we need to know the information that the user has entered so far; for this reason, we keep track of the "state" in which the user is located.
+This image shows the flow of states that the user assumes during the conversation with the bot.
+From the state in which the user is located, the bot can understand what kind of information has been inserted so far, and therefore is able to formulate the next question / answer accordingly.
+
 <img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/flow.png" align="center" />
