@@ -62,3 +62,8 @@ We have a `master` branch that contains production code and `develop` that is us
 
 ### Communication:
 We use a Telegram group to quickly interact with each other and waffle.io for tasks organization and schedule.
+
+## How remind-o-matic works
+
+### Conversational flow
+
