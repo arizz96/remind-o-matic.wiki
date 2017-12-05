@@ -67,4 +67,4 @@ We use a Telegram group to quickly interact with each other and waffle.io for ta
 
 ### Conversational flow
 
-<img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/flow.gif" width="1000" align="center" />
+<img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/flow.gif" align="center" />
