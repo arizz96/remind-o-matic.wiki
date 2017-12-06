@@ -4,7 +4,7 @@ Below, the link to the first Remind-o-matic release:
 https://remind-o-matic.herokuapp.com
 
 ## Features
-The firsT Remind-o-matic release aims to bring back **forgotten places** in the user's mind.
+The first Remind-o-matic release aims to bring back **forgotten places** in the user's mind.
 To do that, the application:
 * recognizes what users say
 * interacts in conversational language
