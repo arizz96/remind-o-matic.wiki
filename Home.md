@@ -10,9 +10,10 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 
 ## Main features
 ### First release
-* recognize what users say (Dialogflow)
-* advise users with helpful information based upon current context
+* recognize what users say (through Dialogflow)
 * interact in conversational language
+* advise users with helpful information based upon current context
+
 ### Final release
 * query third-party services to gain more information (Facebook, Spotify, Tripadvisor, ...)
 * save users' history and use it for successive scenarios
