@@ -1,4 +1,4 @@
-# Welcome to **Remind-o-matic**!      <img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/Ico-RemindOMatic.png" width="60" height="60" align="center" />
+# Welcome to Remind-o-matic!      <img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/Ico-RemindOMatic.png" width="60" height="60" align="center" />
 
 Remind-o-matic is an application that helps people to remind forgotten memories like places or events where they went.
 It starts asking you some informations about what's in your mind; starting from these points, it will propose you some possible alternatives, following you in the remember process.
