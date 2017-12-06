@@ -16,7 +16,6 @@ By the term "place" we mean any point of interest (POI) that can be identified b
 * schools / universities where the user attended when he was young
 * and so on...
 
-
 ## How Remind-o-matic works
 
 ### Like a person
