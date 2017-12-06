@@ -52,3 +52,6 @@ From the state in which the user is located, the bot can understand what kind of
   * Otherwise, switch to the state of Sorry.
 * **End**: If we have reached this state, it means that the user has managed to remember the forgotten place; therefore, the conversation ends.
 * **Sorry**: If we have reached this state, it means that the user has NOT been able to remember the forgotten place, due to the lack of information supplied by him; even here, the conversation ends
+
+### Get keywords from a text
+#### Dialog Flow
