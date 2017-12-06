@@ -1,4 +1,4 @@
-## Remind-o-matic: first Release
+## Remind-o-matic: first release
 
 https://remind-o-matic.herokuapp.com
 
