@@ -1,4 +1,4 @@
-# Welcome to remind-o-matic!      <img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/Ico-RemindOMatic.png" width="60" height="60" align="center" />
+# Welcome to **Remind-o-matic**!      <img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/Ico-RemindOMatic.png" width="60" height="60" align="center" />
 
 Remind-o-matic is an application that helps people to remind forgotten memories like places or events where they went.
 It starts asking you some informations about what's in your mind; starting from these points, it will propose you some possible alternatives, following you in the remember process.
@@ -27,7 +27,7 @@ https://youtu.be/1hR63cO8XLQ
 
 ## Validation strategy
 We have gathered informations with personal interviews and a public questionnaire.
-We ask to the 34 people if they will use a service like remind-o-matic; the results are shown in the following chart:
+We ask to the 34 people if they will use a service like Remind-o-matic; the results are shown in the following chart:
 
 <img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/chart.png" align="center" />
 
