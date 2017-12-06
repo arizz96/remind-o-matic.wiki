@@ -40,7 +40,7 @@ From the state in which the user is located, the bot can understand what kind of
 <img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/flow.png" align="center" />
 
 
-* **First**: at the beginning, Remind-o-matic needs to know the city / region / country and the type of POI (bar, park, museum, school, restaurant, ...) we are looking for. Without this basic information, the application can not continue.
+* **First**: at the beginning, Remind-o-matic needs to know the city / region / country and the type of POI (bar, park, museum, school, restaurant, ...) that the user is looking for. Without this basic information, the application can not continue.
 * **Confirm**: As soon as Remind-o-matic has the basic information, immediately conduct a first search, looking for the main POIs in the city / region / state indicated. After that, it shows the user the results obtained, and asks him if the POI he is looking for is one of these.
   * In the lucky case in which the user immediately finds what he is looking for, he switches to the state of End.
 * **Forward**: If the POI that the user is trying to remember does not fall into those found by the application, Remind-o-matic begins to ask if he remembers nearby POIs that might help find what he is looking for.
