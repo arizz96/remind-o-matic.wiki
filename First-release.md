@@ -1,6 +1,4 @@
-## Remind-o-matic: first release
 Below, the link to the first Remind-o-matic release:
-
 https://remind-o-matic.herokuapp.com
 
 ## Features
