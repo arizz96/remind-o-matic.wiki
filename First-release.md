@@ -27,6 +27,8 @@ Remind-o-matic guides the user through a conversational question-answer flow; du
 ### Use of user information
 Every time the application succeeds in intercepting information useful for the recognition of the place, it conducts research interfacciandosi with the maps; after which, it offers the user a list of possible places similar to those searched by the user.
 
+### End of the conversation
+
 The search for the place ends when the user finally remembers the place he forgot, or when the information obtained so far is too few to identify the place, and the user can no longer remember anything
 
 ### Conversational flow
