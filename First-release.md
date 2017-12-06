@@ -39,3 +39,12 @@ This image shows the flow of states that the user assumes during the conversatio
 From the state in which the user is located, the bot can understand what kind of information has been inserted so far, and therefore is able to formulate the next question / answer accordingly.
 
 <img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/flow.png" align="center" />
+
+
+* **First**: at the beginning, remind-o-matic needs to know the city / region / country and the type of POI (bar, park, museum, school, restaurant, ...) we are looking for. Without this basic information, the application can not continue.
+* **Confirm**:
+* **Forward**:
+* **Near**:
+* **Final Confirm**:
+* **End**:
+* **Sorry**:
