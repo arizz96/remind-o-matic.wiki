@@ -46,8 +46,8 @@ From the state in which the user is located, the bot can understand what kind of
 In the lucky case in which the user immediately finds what he is looking for, he switches to the state of End.
 * **Forward**: If the POI that the user is trying to remember does not fall into those found by the application, Remind-o-matic begins to ask if he remembers nearby POIs that might help find what he is looking for.
 * **Near**: Whenever the user enters a place nearby (eg: "it was near a park"), Remind-o-matic shows a list of places, from which the user will have to select if the place in the vicinity is one of those shown in the list.
-* * If the place in the vicinity is among those shown in the list, then it will return to the state of Confirm (so with the information collected so far Remind-o-matic will propose a new POI to the user).
-* * Otherwise, it will return to the forward state (so you will be asked if he remembers what was nearby)
+** If the place in the vicinity is among those shown in the list, then it will return to the state of Confirm (so with the information collected so far Remind-o-matic will propose a new POI to the user).
+** Otherwise, it will return to the forward state (so you will be asked if he remembers what was nearby)
 * **Final Confirm**:
 * **End**:
 * **Sorry**:
