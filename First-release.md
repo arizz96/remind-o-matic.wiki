@@ -54,4 +54,10 @@ From the state in which the user is located, the bot can understand what kind of
 * **Sorry**: If we have reached this state, it means that the user has NOT been able to remember the forgotten place, due to the lack of information supplied by him; even here, the conversation ends
 
 ### Get keywords from a text
-#### Dialog Flow
+When the user sends a message to Remind-o-matic, the application must be able to extract the key information contained in the message text.
+This is a crucial point for the operation of the application: recognizing the keywords at the right time allows us to understand if the user wants to communicate information about a city, a POI, a choice, and so on.
+
+#### Dialogflow
+To derive this key information, Remind-o-matic uses Dialog flow. Dialogflow is a platform that, once properly trained, allows you to recognize and interpret the value of certain keywords within a text.
+
+Thus, whenever the user sends a message to Remind-o-matic **(1)**, this is first forwarded to Dialogflow to parse the key information contained within the text **(2)**; after that, the key information is returned to the backend of Remind-o-matic **(3)**, which will elaborate the information obtained and which will proceed within the conversational flow. Finally, Remind-o-matic will answer appropriately to the user **(4)**.
