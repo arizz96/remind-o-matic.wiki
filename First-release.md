@@ -1,15 +1,23 @@
-## First Release
+## Remind-o-matic: first Release
 
 https://remind-o-matic.herokuapp.com
 
-The first release of remind-o-matic 
+## Features
+The first release of remind-o-matic aims to bring back forgotten places in the user's mind.
 
-This first demo is able to recognize simple information, such as cities, dates, general places (restaurants, parks, bar, ecc...), and so on.
+### What do we mean by "place"?
+By the term "place" we mean any point of interest (POI) that can be identified by the maps; it might seem like a general definition, but the strength of remind-o-matic is right here. In fact, the app can identify any type of place (POI), such as:
+* places where the user has been to have lunch / dinner, or simply to have a coffee: restaurants, pizzerias, bars, etc ...
+* museums, parks, green areas where the user has spent Sunday afternoons
+* schools / universities where the user attended when he was young
+* and so on...
 
-So when the user sends a message to remind-o-matic, the bot answers by listing the relevant information it has found.
-In addition, to give an idea of the final objective we want to achieve, if the user send a message to remind-o-matic containing a general place and a city (Es.: "Ero in un bar a Verona"), the bot answers by listing the first 3 places he has found near the city.
 
 ## How remind-o-matic works
+
+### Like a person
+
+Remind-o-matic guides the user through a conversational question-answer flow; during the conversation, remind-o-matic will try to extrapolate as much information as possible from the user, asking him for example if he remembers the city where the place he had forgotten was, if he remembers some other place nearby, and so on.
 
 ### Conversational flow
 
