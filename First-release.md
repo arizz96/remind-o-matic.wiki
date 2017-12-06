@@ -1,28 +1,28 @@
 ## Remind-o-matic: first release
-Below, the link to the first remind-o-matic release:
+Below, the link to the first Remind-o-matic release:
 
 https://remind-o-matic.herokuapp.com
 
 ## Features
-The first release of remind-o-matic aims to bring back **forgotten places** in the user's mind.
+The firsT Remind-o-matic release aims to bring back **forgotten places** in the user's mind.
 To do that, the application:
 * recognizes what users say
 * interacts in conversational language
 * advises users with helpful information based upon current context
 
 ### What do we mean by "place"?
-By the term "place" we mean any point of interest (POI) that can be identified by the maps; it might seem like a general definition, but the strength of remind-o-matic is right here. In fact, the app can identify any type of place (POI), such as:
+By the term "place" we mean any point of interest (POI) that can be identified by the maps; it might seem like a general definition, but the strength of Remind-o-matic is right here. In fact, the app can identify any type of place (POI), such as:
 * places where the user has been to have lunch / dinner, or simply to have a coffee: restaurants, pizzerias, bars, etc ...
 * museums, parks, green areas where the user has spent Sunday afternoons
 * schools / universities where the user attended when he was young
 * and so on...
 
 
-## How remind-o-matic works
+## How Remind-o-matic works
 
 ### Like a person
 
-Remind-o-matic guides the user through a conversational question-answer flow; during the conversation, remind-o-matic will try to extrapolate as much information as possible from the user, asking him for example if he remembers the city where the place he had forgotten was, if he remembers some other place nearby, and so on.
+Remind-o-matic guides the user through a conversational question-answer flow; during the conversation, Remind-o-matic will try to extrapolate as much information as possible from the user, asking him for example if he remembers the city where the place he had forgotten was, if he remembers some other place nearby, and so on.
 
 ### Use of user information
 Every time the application succeeds in intercepting information useful for the recognition of the place, it conducts research interfacciandosi with the maps; after which, it offers the user a list of possible places similar to those searched by the user.
