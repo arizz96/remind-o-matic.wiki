@@ -1,9 +1,14 @@
 ## Remind-o-matic: first release
+Below, the link to the first remind-o-matic release:
 
 https://remind-o-matic.herokuapp.com
 
 ## Features
-The first release of remind-o-matic aims to bring back forgotten places in the user's mind.
+The first release of remind-o-matic aims to bring back **forgotten places** in the user's mind.
+To do that, the application:
+* recognizes what users say
+* interacts in conversational language
+* advises users with helpful information based upon current context
 
 ### What do we mean by "place"?
 By the term "place" we mean any point of interest (POI) that can be identified by the maps; it might seem like a general definition, but the strength of remind-o-matic is right here. In fact, the app can identify any type of place (POI), such as:
