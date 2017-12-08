@@ -1,4 +1,5 @@
 # Summary
+### <a href="#application">Remind-o-matic: the application</a>
 ### <a href="#features">Features</a>
 #### <a href="#place">What do we mean by "place"?</a>
 ### <a href="#remind-works">How Remind-o-matic works</a>
@@ -8,6 +9,8 @@
 #### <a href="#conversational">Conversational flow</a>
 #### <a href="#application-workflow">Application workflow</a>
 #### <a href="#keywords">Dialogflow: get keywords from a text</a>
+
+## <a name="application">Remind-o-matic: the application</a>
 
 Below, the **link** to the **first Remind-o-matic release**:
 
