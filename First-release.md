@@ -7,7 +7,7 @@
 #### <a href="#use-information">Use of user information</a>
 #### <a href="#end-conversation">End of the conversation</a>
 #### <a href="#conversational">Conversational flow</a>
-#### <a href="#application-workflow">Application workflow</a>
+#### <a href="#app-workflow">Application workflow</a>
 #### <a href="#keywords">Dialogflow: get keywords from a text</a>
 
 ## <a name="application">Remind-o-matic: the application</a>
@@ -67,7 +67,7 @@ From the state in which the user is located, the bot can understand what kind of
 * **End**: If we have reached this state, it means that the user has managed to remember the forgotten place; therefore, the conversation ends.
 * **Sorry**: If we have reached this state, it means that the user has NOT been able to remember the forgotten place, due to the lack of information supplied by him; even here, the conversation ends
 
-### <a name="application-workflow">Application workflow</a>
+### <a name="app-workflow">Application workflow</a>
 But let's take a closer look at how the application works.
 The Remind-o-matic workflow is shown below:
 
