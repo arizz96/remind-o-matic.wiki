@@ -1,8 +1,11 @@
+#Summary
+###<a href="#primo">Features</a>
+
 Below, the **link** to the **first Remind-o-matic release**:
 
 https://remind-o-matic.herokuapp.com
 
-## Features
+## <a href="#features">Features</a>
 The first Remind-o-matic release aims to bring back **forgotten places** in the user's mind.
 To do that, the application:
 * recognizes what users say
