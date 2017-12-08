@@ -1,6 +1,6 @@
 # Summary
 ### <a href="#application">Remind-o-matic: the application</a>
-### <a href="#features">Features</a>
+### <a href="#features-first">Features</a>
 #### <a href="#place" style="margin.left:5px">What do we mean by "place"?</a>
 ### <a href="#remind-works">How Remind-o-matic works</a>
 #### <a href="#person">Like a person</a>
@@ -16,7 +16,7 @@ Below, the **link** to the **first Remind-o-matic release**:
 
 https://remind-o-matic.herokuapp.com
 
-## <a name="features">Features</a>
+## <a name="features-first">Features</a>
 The first Remind-o-matic release aims to bring back **forgotten places** in the user's mind.
 To do that, the application:
 * recognizes what users say
