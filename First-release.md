@@ -1,7 +1,7 @@
 # Summary
 ### <a href="#application">Remind-o-matic: the application</a>
 ### <a href="#features">Features</a>
-#### <a href="#place">What do we mean by "place"?</a>
+    #### <a href="#place">What do we mean by "place"?</a>
 ### <a href="#remind-works">How Remind-o-matic works</a>
 #### <a href="#person">Like a person</a>
 #### <a href="#use-information">Use of user information</a>
