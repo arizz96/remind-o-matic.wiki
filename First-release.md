@@ -58,6 +58,7 @@ But let's take a closer look at how the application works.
 The Remind-o-matic workflow is shown below:
 
 ![](https://github.com/arizz96/remind-o-matic/blob/develop/public/img/application_flow.gif)
+<img src="https://github.com/arizz96/remind-o-matic/blob/develop/public/img/application_flow.gif" align="center" />
 
 1. The user interacts with the application frontend by typing the message to be sent to Remind-o-matic in the appropriate bar.
 2. When the message is ready, and the user presses the "Send" key, the text of the message is sent to the application backend.
@@ -65,7 +66,7 @@ The Remind-o-matic workflow is shown below:
 4. Once this parsing is done, Dialogflow will return this key information to the Remind-o-matic backend.
 5. At this point, the backend will be able to process the key information that was contained in the text, understanding how the dialogue is proceeding and how the flow of the dialogue is moving.
 6. Depending on the needs dictated by the point in which the dialogue is, the backend can enter the conversation data in the DB, or...
-7. the backend can query the DB, asking to return certain data concerning the history of the conversation with the user
+7. The backend can perform a query to the DB, asking to return certain data concerning the history of the conversation with the user.
 
 
 
