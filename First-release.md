@@ -57,7 +57,6 @@ From the state in which the user is located, the bot can understand what kind of
 But let's take a closer look at how the application works.
 The Remind-o-matic workflow is shown below:
 
-![](https://github.com/arizz96/remind-o-matic/blob/develop/public/img/application_flow.gif)
 <img src="https://github.com/arizz96/remind-o-matic/blob/develop/public/img/application_flow.gif" align="center" />
 
 1. The user interacts with the application frontend by typing the message to be sent to Remind-o-matic in the appropriate bar.
