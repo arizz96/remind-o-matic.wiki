@@ -70,13 +70,9 @@ The Remind-o-matic workflow is shown below:
 9. Maps respond with information on POIs.
 10. The backend communicates the response to the frontend, which may also include information on POIs obtained from the maps.
 
-
-
-### Get keywords from a text
+### Dialogflow Get keywords from a text
 When the user sends a message to Remind-o-matic, the application must be able to extract the key information contained in the message text.
 This is a crucial point for the operation of the application: recognizing the keywords at the right time allows us to understand if the user wants to communicate information about a city, a POI, a choice, and so on.
-
-#### Dialogflow
-To derive this key information, Remind-o-matic uses Dialog flow. Dialogflow is a platform that, once properly trained, allows you to recognize and interpret the value of certain keywords within a text.
-
-Thus, whenever the user sends a message to Remind-o-matic **(1)**, this is first forwarded to Dialogflow to parse the key information contained within the text **(2)**; after that, the key information is returned to the backend of Remind-o-matic **(3)**, which will elaborate the information obtained and which will proceed within the conversational flow. Finally, Remind-o-matic will answer appropriately to the user **(4)**.
+To derive this key information, Remind-o-matic uses **Dialogflow**. Dialogflow is a platform that, once properly trained, allows you to recognize and interpret the value of certain keywords within a text.
+In short, to perform the DialogFlow training, we have inserted, for each "type" of key information that the user can insert (places, POI), typical sentences that the user will most likely write when he has to communicate such information to us, indicating to Dialogflow the position of the key information within the sentence.
+Once this is done, Dialogflow is ready to be used: therefore, once a text is fed to it, the platform automatically extracts the key information.
