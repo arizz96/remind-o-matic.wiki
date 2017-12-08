@@ -66,7 +66,9 @@ The Remind-o-matic workflow is shown below:
 5. At this point, the backend will be able to process the key information that was contained in the text, understanding how the dialogue is proceeding and how the flow of the dialogue is moving.
 6. Depending on the needs dictated by the point in which the dialogue is, the backend can enter the conversation data in the DB, or...
 7. The backend can perform a query to the DB, asking to return certain data concerning the history of the conversation with the user.
-
+8. Now that the backend has information about the last message and about the conversation history, it may decide to make a call to the maps APIs to get information about the POIs.
+9. Maps respond with information on POIs.
+10. The backend communicates the response to the frontend, which may also include information on POIs obtained from the maps.
 
 
 
