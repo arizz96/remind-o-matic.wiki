@@ -53,6 +53,21 @@ From the state in which the user is located, the bot can understand what kind of
 * **End**: If we have reached this state, it means that the user has managed to remember the forgotten place; therefore, the conversation ends.
 * **Sorry**: If we have reached this state, it means that the user has NOT been able to remember the forgotten place, due to the lack of information supplied by him; even here, the conversation ends
 
+### Application workflow
+But let's take a closer look at how the application works.
+The Remind-o-matic workflow is shown below:
+
+1. The user interacts with the application frontend by typing the message to be sent to Remind-o-matic in the appropriate bar.
+2. When the message is ready, and the user presses the "Send" key, the text of the message is sent to the application backend
+3. Before carrying out any processing, the backend must extract the key information contained in the text of the message: for this it sends a request to Dialogflow, which will parse the user's message, thus obtaining the key information contained in the text.
+4. Once this parsing is done, Dialogflow will return this key information to the Remind-o-matic backend.
+5. At this point, the backend will be able to process the key information that was contained in the text, understanding how the dialogue is proceeding and how the flow of the dialogue is moving.
+6. Depending on the needs dictated by the point in which the dialogue is, the backend can enter the conversation data in the DB, or
+7. the backend can query the DB, asking to return certain data concerning the history of the conversation with the user
+
+
+
+
 ### Get keywords from a text
 When the user sends a message to Remind-o-matic, the application must be able to extract the key information contained in the message text.
 This is a crucial point for the operation of the application: recognizing the keywords at the right time allows us to understand if the user wants to communicate information about a city, a POI, a choice, and so on.
