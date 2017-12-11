@@ -37,7 +37,7 @@ By the term "place" we mean any point of interest (POI) that can be identified b
 Remind-o-matic guides the user through a conversational question-answer flow; during the conversation, Remind-o-matic will try to extrapolate as much information as possible from the user, asking him for example if he remembers the city where the place he had forgotten was, if he remembers some other place nearby, and so on.
 
 ### <a name="use-information">Use of user information</a>
-Every time the application succeeds in intercepting information useful for the recognition of the place, it conducts research interfacciandosi with the maps; after which, it offers the user a list of possible places similar to those searched by the user.
+Every time the application succeeds in intercepting information useful for the recognition of the place, it conducts research interfacing itself with the maps; after which, it offers the user a list of possible places similar to those searched by the user.
 
 ### <a name="end-conversation">End of the conversation</a>
 
