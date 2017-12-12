@@ -8,20 +8,22 @@ During our lifetime, we live a lot of beautiful experiences that, GODDAMMIT, wil
 
 Remind-o-matic will help you to find out these informations, asking you few questions about places, music, time and anything else that you can remember about the fact.
 
-## Main features
-### First release
+# Summary
+
+## <a name="features">Main features</a>
+### <a name="first">First release</a>
 * recognize what users say
 * interact in conversational language
 * advise users with helpful information based upon current context
 
-### Final release
+### <a name="final">Final release</a>
 * query third-party services to gain more information (Facebook, Spotify, Tripadvisor, ...)
 * save users' history and use it for successive scenarios
 * expose public APIs
 * share memories on socials
 * interact with voice control
 
-## Mockup
+## <a name="mockup">Mockup</a>
 
 https://youtu.be/1hR63cO8XLQ
 
