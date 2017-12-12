@@ -92,7 +92,7 @@ The Remind-o-matic workflow is shown below:
 8. Now that the backend has information about the last message and about the conversation history, it may decide to make a call to the maps APIs to get information about the POIs.
 9. Maps respond with information on POIs.
 10. The backend communicates the response to the frontend, which may also include information on POIs obtained from the maps.
-11. The frontend shows the user the answer sent by the bot.
+11. The frontend shows to the user the answer sent by the bot.
 
 ### <a name="keywords">Dialogflow: get keywords from a text</a>
 When the user sends a message to Remind-o-matic, the application must be able to extract the key information contained in the message text.
