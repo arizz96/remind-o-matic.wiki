@@ -17,6 +17,7 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 ### <a href="#acceptance">Acceptance strategy</a>
 ### <a href="#users">Final users</a>
 ### <a href="#organization">Organization and user stories</a>
+#### <a href="#waffle">Waffle</a>
 #### <a href="#components">Components:</a>
 #### <a href="#branch">Branching strategy:</a>
 #### <a href="#communication">Communication:</a>
@@ -51,6 +52,8 @@ When the application can't go further on the memory recognition, it will ask the
 Our application can be used by everyone wants to remember a certain event about his past, or by everyone wants to find a place or an event without knowing all the details.
 
 ## <a name="organization">Organization and user stories</a>
+
+### <a name="waffle">Waffle</a>
 
 https://waffle.io/arizz96/remind-o-matic
 
