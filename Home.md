@@ -28,7 +28,7 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 * interact with voice control
 
 ## <a name="mock">Mockup</a>
-
+Below, the link to the first Remind-o-matic mockup:
 https://youtu.be/1hR63cO8XLQ
 
 ## Validation strategy
