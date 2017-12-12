@@ -13,6 +13,13 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 #### <a href="#first">First release</a>
 #### <a href="#final">Final release</a>
 ### <a href="#mock">Mockup</a>
+### <a href="#validation">Validation strategy</a>
+### <a href="#acceptance">Acceptance strategy</a>
+### <a href="#users">Final users</a>
+### <a href="#organization">Organization and user stories</a>
+#### <a href="#components">Components:</a>
+#### <a href="#branch">Branching strategy:</a>
+#### <a href="#communication">Communication:</a>
 
 ## <a name="features">Main features</a>
 ### <a name="first">First release</a>
@@ -31,31 +38,31 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 Below, the link to the first Remind-o-matic mockup:
 https://youtu.be/1hR63cO8XLQ
 
-## Validation strategy
+## <a name="validation">Validation strategy</a>
 We have gathered informations with personal interviews and a public questionnaire.
 We ask to the 34 people if they will use a service like Remind-o-matic; the results are shown in the following chart:
 
 <img src="https://github.com/arizz96/remind-o-matic/blob/master/mockup/chart.png" align="center" />
 
-## Acceptance strategy
+## <a name="acceptance">Acceptance strategy</a>
 When the application can't go further on the memory recognition, it will ask the user to validate the results given. The user can edit the result and give a feedback about his experience with our application.
 
-## Final users
+## <a name="users">Final users</a>
 Our application can be used by everyone wants to remember a certain event about his past, or by everyone wants to find a place or an event without knowing all the details.
 
-## Organization and user stories
+## <a name="organization">Organization and user stories</a>
 
 https://waffle.io/arizz96/remind-o-matic
 
-### Components:
+### <a name="components">Components:</a>
 * Alessandro Rizzo   (178182) Backend Developer
 * Leonardo Dal Ronco (177928) DialogFlow & DB master
 * Giulio Pellizzari  (178052) Backend Developer
 * Domenico Stefani   (178495) Frontend Developer
 * Matteo Tadiello    (180008) Frontend Developer
 
-### Branching strategy:
+### <a name="branch">Branching strategy:</a>
 We have a `master` branch that contains production code and `develop` that is used for testing purposes. We will create a new branch for every feature or fix, named respectively `feature/<name>` and `fix/<name>`.
 
-### Communication:
+### <a name="communication">Communication:</a>
 We use a Telegram group to quickly interact with each other and waffle.io for tasks organization and schedule.
