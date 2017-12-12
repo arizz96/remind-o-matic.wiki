@@ -100,3 +100,12 @@ This is a crucial point for the operation of the application: recognizing the ke
 To derive this key information, Remind-o-matic uses **Dialogflow**. Dialogflow is a platform that, once properly trained, allows you to recognize and interpret the value of certain keywords within a text.
 In short, to perform the DialogFlow training, we have inserted, for each "type" of key information that the user can insert (places, POI), typical sentences that the user will most likely write when he has to communicate such information to us, indicating to Dialogflow the position of the key information within the sentence.
 Once this is done, Dialogflow is ready to be used: therefore, once a text is fed to it, the platform automatically extracts the key information.
+
+## Acceptance test
+Per verificare il grado di soddisfazione degli utenti nell'uso di Remind-o-matic, è stato chiesto loro di compilare un form dopo aver provato ad utilizzare l'applicazione. Dai risultati del form è emerso che:
+* L'applicazione svolge la sua funzionalità di riconoscere POI dopo aver recuperato diverse informazioni dall'utente.
+* Il flusso da noi imposto per la conversazione con il bot limita in parte le varie sfaccettature che può assumere una conversazione.
+Nel complesso, gli utenti si ritengono comunque soddisfatti delle funzionalità offerte dall'applicazione.
+
+## Known bugs
+A causa della difficoltà di gestione di una conversazione più "umana" possibile con l'utente, siamo stati costretti a sviluppare un grafo che dettasse determinati vincoli sulle strade che la conversazione poteva assumere. Per questo l'utente si trova "guidato" lungo quasi tutta la fase conversazionale; tuttavia, per un progetto di questo tipo, l'imposizione di una sorta di logica conversazionale ci è parsa la soluzione migliore e più efficace.
