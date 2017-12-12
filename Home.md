@@ -9,10 +9,10 @@ During our lifetime, we live a lot of beautiful experiences that, GODDAMMIT, wil
 Remind-o-matic will help you to find out these informations, asking you few questions about places, music, time and anything else that you can remember about the fact.
 
 # Summary
-### <a href="features">Main features</a>
-#### <a href="first">First release</a>
-#### <a href="final">Final release</a>
-### <a href="mockup">Mockup</a>
+### <a href="#features">Main features</a>
+#### <a href="#first">First release</a>
+#### <a href="#final">Final release</a>
+### <a href="#mockup">Mockup</a>
 
 ## <a name="features">Main features</a>
 ### <a name="first">First release</a>
