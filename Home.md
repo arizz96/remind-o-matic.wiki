@@ -18,9 +18,9 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 ### <a href="#users">Final users</a>
 ### <a href="#organization">Organization and user stories</a>
 #### <a href="#waf">Waffle</a>
-#### <a href="#comp">Components:</a>
-#### <a href="#branch">Branching strategy:</a>
-#### <a href="#com">Communication:</a>
+#### <a href="#comp">Components</a>
+#### <a href="#branch">Branching strategy</a>
+#### <a href="#com">Communication</a>
 
 ## <a name="features">Main features</a>
 ### <a name="first">First release</a>
