@@ -1,5 +1,7 @@
 # Summary
 ### <a href="#application">Remind-o-matic: the application</a>
+#### <a href="#heroku">Remind-o-matic on Heroku</a>
+#### <a href="#apiary">API Documentation on Apiary</a>
 ### <a href="#features-first">Features</a>
 #### <a href="#place" style="margin.left:5px">What do we mean by "place"?</a>
 ### <a href="#remind-works">How Remind-o-matic works</a>
@@ -12,9 +14,16 @@
 
 ## <a name="application">Remind-o-matic: the application</a>
 
-Below, the **link** to the **first Remind-o-matic release**:
+### <a name="heroku">Remind-o-matic on Heroku</a>
+Below, the link to the **first Remind-o-matic release**, deployed on Heroku:
 
 https://remind-o-matic.herokuapp.com
+
+### <a name="apiary">API Documentation on Apiary</a>
+
+Below, the link to the **Remind-o-matic API Documentation**, developed on Apiary:
+
+https://remindomatic1.docs.apiary.io/#reference
 
 ## <a name="features-first">Features</a>
 The first Remind-o-matic release aims to bring back **forgotten places** in the user's mind.
