@@ -11,8 +11,8 @@
 #### <a href="#conversational">Conversational flow</a>
 #### <a href="#app-workflow">Application workflow</a>
 #### <a href="#keywords">Dialogflow: get keywords from a text</a>
-### </a href="#acceptance">Acceptance test</a>
-### </a href="#known">Known bugs</a>
+### <a href="#acceptance">Acceptance test</a>
+### <a href="#known">Known bugs</a>
 
 ## <a name="application">Remind-o-matic: the application</a>
 
@@ -103,7 +103,7 @@ To derive this key information, Remind-o-matic uses **Dialogflow**. Dialogflow i
 In short, to perform the DialogFlow training, we have inserted, for each "type" of key information that the user can insert (places, POI), typical sentences that the user will most likely write when he has to communicate such information to us, indicating to Dialogflow the position of the key information within the sentence.
 Once this is done, Dialogflow is ready to be used: therefore, once a text is fed to it, the platform automatically extracts the key information.
 
-## </a name="acceptance">Acceptance test</a>
+## <a name="acceptance">Acceptance test</a>
 To verify users' satisfaction with Remind-o-matic, we ask them to fill a form after testing our application. The results show that:
 * Given to the application some information about the POI, it is able to discover the forgotten place.
 * The conversational flow that we have forced sometimes may limit the variety of dialogue's aspects.
