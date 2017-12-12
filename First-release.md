@@ -60,7 +60,7 @@ This image shows the flow of states that the user assumes during the conversatio
 
 From the state in which the user is located, the bot can understand what kind of information has been inserted so far, and therefore is able to formulate the next question / answer accordingly.
 
-<img src="https://github.com/arizz96/remind-o-matic/blob/develop/public/img/flow.gif" align="center" />
+<img src="https://github.com/arizz96/remind-o-matic/blob/master/public/img/flow.gif" align="center" />
 
 
 * **First**: at the beginning, Remind-o-matic needs to know the city / region / country and the type of POI (bar, park, museum, school, restaurant, ...) that the user is looking for. Without this basic information, the application can not continue.
@@ -80,7 +80,7 @@ From the state in which the user is located, the bot can understand what kind of
 But let's take a closer look at how the application works.
 The Remind-o-matic workflow is shown below:
 
-<img src="https://github.com/arizz96/remind-o-matic/blob/develop/public/img/application_flow.gif" align="center" />
+<img src="https://github.com/arizz96/remind-o-matic/blob/master/public/img/application_flow.gif" align="center" />
 
 1. The user interacts with the application frontend by typing the message to be sent to Remind-o-matic in the appropriate bar.
 2. When the message is ready, and the user presses the "Send" key, the text of the message is sent to the application backend.
