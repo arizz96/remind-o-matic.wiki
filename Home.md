@@ -18,9 +18,9 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 ### <a href="#users">Final users</a>
 ### <a href="#organization">Organization and user stories</a>
 #### <a href="#waf">Waffle</a>
-#### <a href="#components">Components:</a>
+#### <a href="#comp">Components:</a>
 #### <a href="#branch">Branching strategy:</a>
-#### <a href="#communication">Communication:</a>
+#### <a href="#com">Communication:</a>
 
 ## <a name="features">Main features</a>
 ### <a name="first">First release</a>
@@ -59,7 +59,7 @@ Below, the link to Waffle, to view all the project issues :
 
 https://waffle.io/arizz96/remind-o-matic
 
-### <a name="components">Components:</a>
+### <a name="comp">Components:</a>
 * Alessandro Rizzo   (178182) Backend Developer
 * Leonardo Dal Ronco (177928) DialogFlow & DB master
 * Giulio Pellizzari  (178052) Backend Developer
@@ -69,5 +69,5 @@ https://waffle.io/arizz96/remind-o-matic
 ### <a name="branch">Branching strategy:</a>
 We have a `master` branch that contains production code and `develop` that is used for testing purposes. We will create a new branch for every feature or fix, named respectively `feature/<name>` and `fix/<name>`.
 
-### <a name="communication">Communication:</a>
+### <a name="com">Communication:</a>
 We use a Telegram group to quickly interact with each other and waffle.io for tasks organization and schedule.
