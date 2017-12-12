@@ -12,7 +12,7 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 ### <a href="#features">Main features</a>
 #### <a href="#first">First release</a>
 #### <a href="#final">Final release</a>
-### <a href="#mockup">Mockup</a>
+### <a href="#mock">Mockup</a>
 
 ## <a name="features">Main features</a>
 ### <a name="first">First release</a>
@@ -27,7 +27,7 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 * share memories on socials
 * interact with voice control
 
-## <a name="mockup">Mockup</a>
+## <a name="mock">Mockup</a>
 
 https://youtu.be/1hR63cO8XLQ
 
