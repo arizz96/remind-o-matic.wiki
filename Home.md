@@ -54,6 +54,7 @@ Our application can be used by everyone wants to remember a certain event about 
 ## <a name="organization">Organization and user stories</a>
 
 ### <a name="waf">Waffle</a>
+Below, the link to Waffle, to view all the project issues :
 
 https://waffle.io/arizz96/remind-o-matic
 
