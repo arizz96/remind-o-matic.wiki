@@ -37,6 +37,7 @@ Remind-o-matic will help you to find out these informations, asking you few ques
 
 ## <a name="mock">Mockup</a>
 Below, the link to the first Remind-o-matic mockup:
+
 https://youtu.be/1hR63cO8XLQ
 
 ## <a name="validation">Validation strategy</a>
