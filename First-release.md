@@ -102,10 +102,11 @@ In short, to perform the DialogFlow training, we have inserted, for each "type" 
 Once this is done, Dialogflow is ready to be used: therefore, once a text is fed to it, the platform automatically extracts the key information.
 
 ## Acceptance test
-Per verificare il grado di soddisfazione degli utenti nell'uso di Remind-o-matic, è stato chiesto loro di compilare un form dopo aver provato ad utilizzare l'applicazione. Dai risultati del form è emerso che:
-* L'applicazione svolge la sua funzionalità di riconoscere POI dopo aver recuperato diverse informazioni dall'utente.
-* Il flusso da noi imposto per la conversazione con il bot limita in parte le varie sfaccettature che può assumere una conversazione.
-Nel complesso, gli utenti si ritengono comunque soddisfatti delle funzionalità offerte dall'applicazione.
+To verify users' satisfaction with Remind-o-matic, we ask them to fill a form after testing our application. The results show that:
+* Given to the application some information about the POI, it is able to discover the forgotten place.
+* The conversational flow that we have forced sometimes may limit the variety of dialogue's aspects.
+
+Despite this, users are satisfied of application functionalities.
 
 ## Known bugs
-A causa della difficoltà di gestione di una conversazione più "umana" possibile con l'utente, siamo stati costretti a sviluppare un grafo che dettasse determinati vincoli sulle strade che la conversazione poteva assumere. Per questo l'utente si trova "guidato" lungo quasi tutta la fase conversazionale; tuttavia, per un progetto di questo tipo, l'imposizione di una sorta di logica conversazionale ci è parsa la soluzione migliore e più efficace.
+Due to the difficulty to manage a "human conversation" with the user, we have had to develop a graph that restricted the possible ways of the dialogue; so user feels like he's "driven" along all the conversation. However, force a conversational flow for this project seemed us to be the best and more efficient solution.
